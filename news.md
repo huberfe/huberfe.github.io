@@ -7,6 +7,10 @@ layout: page
 
 ## News
 
+- Talk at [QIP 2027](https://qipconference.org/2027/accepted-papers/):
+[On the two-copy distillability of Werner states and a new partial trace inequality](https://arxiv.org/abs/2607.24309). \\
+Joint work with Thomas C. Fraser (U. Copenhagen) and Balázs Pozsgay, István Vona (both Eötvös Loránd University Budapest).
+
 - 24-26 November 2026: Kick-off meeting of the [ToDiQT QuantERA consortium](https://quantera-todiqt.github.io/). 
 
 - 1 October 2026: Om Joglekar joins the group as PhD student to work on Hamiltonians and token graphs. Welcome!
