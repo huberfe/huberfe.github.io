@@ -78,6 +78,10 @@ Previous members:
 ## Papers
 You can find my work on [arXiv](https://arxiv.org/a/huber_f_1.html), [ORCiD](https://orcid.org/0000-0002-3856-4018), and [Google Scholar](https://scholar.google.com/citations?user=1O58f3gAAAAJ&hl=en&oi=ao).
 
+[38] **All the linear entropies of three quantum systems**\\
+Simon Morelli, Felix Huber\\
+[arXiv:2612.17074](https://arxiv.org/abs/2612.17074)
+
 [37] **Counterexamples to the fractional coloring conjecture for triply efficient shadow tomography**\\
 Jędrzej Stempin, Santiago Llorens, Felix Huber\\
 [arXiv:2608.20113](https://arxiv.org/abs/2608.20113)
