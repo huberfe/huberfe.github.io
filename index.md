@@ -6,7 +6,7 @@ layout: page
 
 ![](Huber_wide.jpeg)
 
-> **PhD and postdoc positions available in my group at U. Gdańsk! See [Jobs](https://huberfe.github.io/jobs).**
+> **Postdoc positions available in my group at U. Gdańsk! See [Jobs](https://huberfe.github.io/jobs).**
 
 
 I am an Assistant Professor at the Institute of Informatics at the University of Gdańsk.

@@ -8,7 +8,7 @@ layout: page
 
 --------------------------------------
 
-Postdoc/PhD candidates should have a PhD/MSc in Physics, Mathematics, or Computer Science with a thesis in one the following areas: quantum information and computation, mathematical programming, combinatorial optimization, or coding theory. Postdoc candidates should have a significant research record in the field. We appreciate proactive researchers with a good ability for cooperation, a methodological way of working, and proficiency in English. Programming experience (Python/Julia, Sage, GAP, semidefinite programming) is a plus.
+Postdoc/PhD candidates should have a PhD/MSc in Physics, Mathematics, or Computer Science with a thesis in one the following areas: quantum information and computation, mathematical programming, combinatorial optimization, or coding theory. Postdoc candidates should have a significant research record in the field. We appreciate proactive researchers with a good ability for cooperation, a methodological way of working, and proficiency in English. Programming (Python/Julia, Sage, GAP, semidefinite programming) and machine learning experience is a plus.
 
 The positions profit from a vibrant quantum community at the Institutes of Theoretical Physics and Informatics of U. Gdańsk and the [ICTQT Gdańsk](https://ictqt.ug.edu.pl/).
 We welcome applicants from all backgrounds, and promote a friendly, safe, and supporting team work environment.
@@ -16,10 +16,13 @@ We welcome applicants from all backgrounds, and promote a friendly, safe, and su
 All positions includes Polish social security coverage, including health insurance. See [Calculla](https://calculla.com/polish_net_gross_earnings_calculator) for approximate net earnings, and [Numbeo](https://www.numbeo.com/cost-of-living/in/Gdansk) for cost of living estimates.
 
 
+## PhD positions: currently no specially funded openings. 
+The U. Gdańsk [Doctoral Schoo](https://ug.edu.pl/rekrutacja/szkoly_doktorskie/wykaz-szkol-doktorskich/szkola-doktorska-przy-wydziale-matematyki-fizyki-i-informatyki) hires in summer. 
+(Warning: the english pages are incomplete and the admission process complicated. The best option is to apply via a separately funded position.)
+
 --------------------------------------
 
-## QuantERA Postdoc (3 years). Deadline 01.09.2026
-
+## QuantERA Postdoc (3 years). Deadline 30.01.2027
 Postdoc position available within the QuantERA project [SDPCode](https://quantera-sdpcode.github.io/) on bounds on quantum codes 
 and randomized code and tensor-network constructions. Possible research topics are:
 
@@ -29,20 +32,7 @@ and randomized code and tensor-network constructions. Possible research topics a
 
 The position is offered for 2 years, with a salary of approx. 140'000 PLN gross / year and generous travel funding. 
 
-Applicants should send their application (CV, names + email of two references, copy or link to PhD thesis, a research statement is strongly encouraged, signed [data processing statement](data_processing_statement_POSTDOC.pdf)) with subject “SDPCode Postdoc” to: felix.huber@ug.edu.pl
-
-
-## QuantERA Postdoc (3 years). Deadline 30.09.2026
-
-Postdoc position available within the QuantERA project [ToDiQT](https://quantera-todiqt.github.io/) on device independent code certification. 
-Possible research topics are:
-
-- device independent certification of quantum codes
-- device independent certification of error correction protocols
-
-The position is offered for 2 years, with a salary of approx. 140'000 PLN gross / year and generous travel funding.
-
-Applicants should send their application (CV, names + email of two references, copy or link to PhD thesis, a research statement is strongly encouraged, signed [data processing statement](data_processing_statement_POSTDOC.pdf)) with subject “ToDiQT Postdoc” to: felix.huber@ug.edu.pl
+Applicants should send their application (CV, names + email of two references, copy or link to PhD thesis, a research statement is strongly encouraged, signed [data processing statement](data_processing_statement_POSTDOC.pdf)) with subject “SDPCode Postdoc” to: felix.huber@ug.edu.p
 
 
 ## Postdoc (2 years). Open till filled.
