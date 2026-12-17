@@ -22,6 +22,7 @@ nav:
  - name: "News"
    link: "news"
  - name: "Open Positions"
+   link: "jobs"
  - name: "AME Table"
    link: "ame"
  - name: "Code bounds"
