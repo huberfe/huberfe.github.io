@@ -64,13 +64,25 @@ Previous members:
 - Swiss National Science Foundation (SNF) Doc.Mobility fellowship, [_Thermal and ground states of local Hamiltonians_](http://p3.snf.ch/project-165024) (2016 --- 2017).
 
 
-## Talks
+## selected Talks
 
-[Counterexamples to the fractional coloring conjecture for shadow tomography](talks/fractional_coloring_Krakow_2026.pdf), 7 Sept 2026, Jagiellonian U. Kraków
+Counterexamples to the fractional coloring conjecture for shadow tomography, [slides](talks/fractional_coloring_Krakow_2026.pdf), 7 Sept 2026, Jagiellonian U. Kraków
 
-[SDP bounds on quantum codes](talks/SDP_bounds_talk_Edinburgh_2026.pdf), SIAM Conference on Optimization (OP26), Jun 2-6 2026, Edinburgh 
+SDP bounds on quantum codes, [slides](talks/SDP_bounds_talk_Edinburgh_2026.pdf), SIAM Conference on Optimization (OP26), Jun 2-6 2026, Edinburgh 
 
-[Second order cone relaxations for quantum Max Cut](talks/QMC_IWOTA_2025.pdf), IWOTA 2025, 14 - 18 Jul 2025, Enschede
+Second order cone relaxations for quantum Max Cut, [slides](talks/QMC_IWOTA_2025.pdf), IWOTA 2025, 14 - 18 Jul 2025, Enschede
+
+Refuting spectral compatibility of quantum marginals, [video](https://www.youtube.com/watch?v=NvucgQi8TFE), Theory of Quantum Computation, Communication and Cryptography (TQC 2023), Jul 2023, Aveiro 
+
+Positive maps and Matrix Contractions from the Symmetric Group, [video](https://www.youtube.com/watch?v=hSJt89MbIig), CFT PAN Warsaw, 5 Oct 2022
+
+Exponentially many monogamy and correlation constraints, [video](https://www.youtube.com/watch?v=esC5uzOQZ3Q), Modern Topics Conference and Convexity Workshop, 6-17 Aug 2018, Natal
+
+New approaches to the quantum marginal problem, [video](https://www.youtube.com/watch?v=j3A7yan9hPs), CFT PAN Warsaw, 28 Feb 2018
+
+
+
+
 
 ...
 
@@ -108,7 +120,7 @@ Jȩdrzej Stempin, Gerard A. Munné, Santiago Llorens, and Felix Huber \\
 
 [31] **SDP bounds on quantum codes: rational certificates**\\
 Gerard A. Munné and Felix Huber \\
-[arXiv:2603.19901](https://arxiv.org/abs/2603.19901)
+[arXiv:2603.19901](https://arxiv.org/abs/2603.19901), [IEEE Transactions on Information Theory (2026)](https://doi.org/10.1109/TIT.2026.3764684)
 
 [30] **Lovász theta and Shearer lower bounds on Quantum Max Cut**\\
 Felix Huber\\
